@@ -5,7 +5,7 @@ Hello World
 
 **Project Description**: 
 A refresher on the basics of creating Rust projects. I have not written in Rust in over a year. I have not made any new repositories on GitHub recently either. This project is a refresher on both. 
- * [Youtube Demonstration](https://youtu.be/D-pmMfKCimU)
+ * [Youtube Demonstration](https://youtu.be/8vFk-D89pQM)
 
 
 # Instructions for Build and Use
